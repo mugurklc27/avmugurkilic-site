@@ -845,15 +845,7 @@ g.globalAlpha=.06;g.fillStyle='#fff';g.beginPath();g.arc(W-60,300,300,0,Math.PI*
 function devam(){
 g.textAlign='left';g.fillStyle='#fff';g.font='700 50px '+S;g.fillText('Av. Mustafa Uğur KILIÇ',L+130,172);
 g.fillStyle='#aeb6d6';g.font='500 27px '+P;g.fillText('AVUKAT  ·  GAZİANTEP',L+132,212);
-var et=('HUKUKİ GELİŞME  ·  '+x.tarih).toLocaleUpperCase('tr-TR');g.font='600 28px '+P;var ew=g.measureText(et).width+56;
-g.fillStyle='#e8c46a';rr(g,L,270,ew,58,29);g.fill();g.fillStyle='#0b1745';g.fillText(et,L+28,309);
-g.fillStyle='#aeb6d6';g.font='600 28px '+P;g.fillText(x.etiket.toLocaleUpperCase('tr-TR'),L,392);
-g.fillStyle='#fff';g.font='700 72px '+S;var y=480;sar(g,x.bas,W-2*L,4).forEach(function(l){g.fillText(l,L,y);y+=80});
-y+=10;var m=maddeler(x),kh=0;g.font='500 35px '+P;var bl=m.map(function(t){var s=sar(g,t,W-2*L-130,4);kh+=s.length*46+26;return s});kh+=34;
-g.fillStyle='#fff';rr(g,L,y,W-2*L,kh,22);g.fill();var yy=y+58;
-bl.forEach(function(s){g.fillStyle='#e8c46a';g.beginPath();g.arc(L+52,yy-12,10,0,Math.PI*2);g.fill();g.fillStyle='#0b1745';g.font='500 35px '+P;s.forEach(function(l){g.fillText(l,L+88,yy);yy+=46});yy+=26});
-y+=kh+64;g.fillStyle='#fff';g.font='600 36px '+P;g.fillText('Ayrıntısı web sitemizde',L,y);
-g.fillStyle='#e8c46a';g.font='600 34px '+P;g.fillText('avmugurkilic.com/guncel',L,y+50);
+var et=('HUKUKİ GELİŞME  ·  '+x.tarih).toLocaleUpperCase('tr-TR');g.font='700 72px '+S;var bs=sar(g,x.bas,W-2*L,5);var m=maddeler(x),kh=0;g.font='500 35px '+P;var bl=m.map(function(t){var s=sar(g,t,W-2*L-130,4);kh+=s.length*46+26;return s});kh+=34;var ust=270,alt=H-330,bh=210+bs.length*80+10+kh,o=ust+Math.max(0,Math.round((alt-ust-bh)/2));g.font='600 28px '+P;var ew=g.measureText(et).width+56;g.fillStyle='#e8c46a';rr(g,L,o,ew,58,29);g.fill();g.fillStyle='#0b1745';g.fillText(et,L+28,o+39);g.fillStyle='#aeb6d6';g.font='600 28px '+P;g.fillText(x.etiket.toLocaleUpperCase('tr-TR'),L,o+122);g.fillStyle='#fff';g.font='700 72px '+S;var y=o+210;bs.forEach(function(l){g.fillText(l,L,y);y+=80});y+=10;g.fillStyle='#fff';rr(g,L,y,W-2*L,kh,22);g.fill();var yy=y+58;bl.forEach(function(s){g.fillStyle='#e8c46a';g.beginPath();g.arc(L+52,yy-12,10,0,Math.PI*2);g.fill();g.fillStyle='#0b1745';g.font='500 35px '+P;s.forEach(function(l){g.fillText(l,L+88,yy);yy+=46});yy+=26});var fy=Math.max(y+kh+90,H-210);g.globalAlpha=.25;g.fillStyle='#fff';g.fillRect(L,fy-80,W-2*L,2);g.globalAlpha=1;g.fillStyle='#fff';g.font='600 36px '+P;g.fillText('Ayrıntısı web sitemizde',L,fy);g.fillStyle='#e8c46a';g.font='600 34px '+P;g.fillText('avmugurkilic.com/guncel',L,fy+50);
 c.toBlob(function(b){cb(b)},'image/png')}
 var im=new Image();im.onload=function(){g.fillStyle='#fff';g.beginPath();g.arc(L+52,150,56,0,Math.PI*2);g.fill();var h=84,w=im.width*h/im.height;g.drawImage(im,L+52-w/2,108,w,h);devam()};im.onerror=devam;im.src='/logo.png'}
 function indir(b,ad){var u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=ad;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}
